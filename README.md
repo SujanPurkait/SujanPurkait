@@ -228,8 +228,24 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=for-the-badge)
+![VBA](https://img.shields.io/badge/VBA-217346?style=for-the-badge)
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-37474F?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-4527A0?style=for-the-badge)
+![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-C62828?style=for-the-badge)
 
 </div>
+
+## 🏅 Certifications
+
+| Certification | Issued By |
+|---|---|
+| 🐍 **Certified Python Developer** | IBM and Infosys |
+| 📣 **Certified Digital Marketer and Data Analyst** | Google |
+| 🤖 **Certified in Robotic Process Automation (RPA)** | UiPath |
+
 
 ## ⭐ Client Promise
 
