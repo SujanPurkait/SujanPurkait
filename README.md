@@ -34,6 +34,11 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 
 ---
 
+## 📝 Bio
+
+**Sujan Purkait** is an IT Engineer from Diamond Harbour, India, with 6+ years of experience across the complete IT sector. He builds websites and web applications, develops Android mobile apps and custom business software, sets up servers, networking and cloud infrastructure, secures and maintains systems, and grows businesses through digital marketing — SEO, Google & Meta ads, social media, YouTube and content marketing. From the first idea to launch and long-term support, he handles every project end to end with clean design, honest pricing, on-time delivery and full support after launch.
+
+
 ## 🚀 What I Do — Complete IT Services
 
 | Area | Services |
