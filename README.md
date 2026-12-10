@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Sujan%20Purkait&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Engineer%20%C2%B7%20Website%20%26%20Mobile%20App%20Developer&descAlignY=58&descSize=18" width="100%" alt="Sujan Purkait" />
+<img src="./assets/header-3d.svg" width="100%" alt="Sujan Purkait — 3D animated header" />
 
 <a href="https://github.com/SujanPurkait">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2C9CF4&center=true&vCenter=true&width=720&lines=I+build+websites+that+grow+businesses;Mobile+apps+with+clean%2C+modern+UI;Custom+software+%26+complete+IT+solutions;6%2B+years+of+software+development" alt="Typing animation" />
@@ -46,7 +46,7 @@ I'm an **IT Engineer** with **6+ years of experience in software development**. 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,android,git,github&perline=9" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,androidstudio,git,github&perline=9" alt="Tech stack" />
 
 <br/><br/>
 
@@ -78,16 +78,7 @@ I'm an **IT Engineer** with **6+ years of experience in software development**. 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SujanPurkait&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SujanPurkait&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
-
-<br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SujanPurkait&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SujanPurkait&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
 
 </div>
 
