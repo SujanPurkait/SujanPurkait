@@ -110,6 +110,39 @@ I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I h
 
 </div>
 
+<div align="center">
+
+### 🤖 **AI & Automation**
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+![AI Tools](https://img.shields.io/badge/AI_Tools-FF6F00?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-4CAF50?style=for-the-badge)
+![Chatbots](https://img.shields.io/badge/Chatbots-0088CC?style=for-the-badge)
+
+### 🛒 **E-Commerce & Payments**
+
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)
+
+### 🌐 **Networking & IT Support**
+
+![Networking](https://img.shields.io/badge/Networking-1565C0?style=for-the-badge)
+![CCTV](https://img.shields.io/badge/CCTV_Setup-37474F?style=for-the-badge)
+![Remote Support](https://img.shields.io/badge/Remote_Support-2E7D32?style=for-the-badge)
+![Hardware](https://img.shields.io/badge/Hardware-6D4C41?style=for-the-badge)
+![Troubleshooting](https://img.shields.io/badge/Troubleshooting-D84315?style=for-the-badge)
+
+</div>
+
+## ⭐ Client Promise
+
+> ✅ **On-time delivery** &nbsp;•&nbsp; ✅ **Clean, quality work** &nbsp;•&nbsp; ✅ **Honest pricing** &nbsp;•&nbsp; ✅ **Full support after launch**
+>
+> Your project is treated like my own — from the first discussion to long after launch.
+
 ---
 
 ## 🏆 Highlights
