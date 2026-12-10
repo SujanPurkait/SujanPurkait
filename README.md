@@ -54,6 +54,7 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 | 🎨 **UI/UX & Graphics** | Clean interfaces, banners, logos, social media creatives |
 | 📣 **Digital Marketing** | SEO, Google Ads, Meta (Facebook/Instagram) Ads, social media marketing, YouTube marketing, content & email marketing, Google Business Profile, analytics & growth strategy |
 | 🛠️ **IT Support** | Troubleshooting, system setup, end-to-end digital services |
+| 🏢 **Business Registration & Licensing** | Company & MSME registration, GST & IT returns, trademark & IP, trade licence, FSSAI food licence, drug licence, IVR number |
 
 ---
 
@@ -273,6 +274,24 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 | 5️⃣ **Support** | Maintenance, updates, and help whenever you need |
 
 ---
+
+## 💼 Business & Registration Services
+
+- 🏢 **Company Registration** — private firms and MSMEs
+- 🧾 **GST & IT Returns** — registration and return filing
+- ™️ **Trademark & IP** — brand protection
+- 🪪 **Trade Licence, FSSAI Food Licence & Drug Licence**
+- 📌 **MSME Registration**
+- ☎️ **IVR Number** for business communication
+- 🎨 **Logo & Branding** — complete brand identity
+
+## 🌟 Portfolio Highlights
+
+- 🏦 **SecureFin Banking App** — secure banking experience
+- 🛡️ **CyberGuard Dashboard** — cyber security monitoring
+- 🛒 **E-Shop Enterprise** — e-commerce platform
+- 🤖 **AI Chat Assistant** — intelligent chat solution
+
 
 ## ⭐ Featured Projects
 
