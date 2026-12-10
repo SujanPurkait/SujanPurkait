@@ -293,6 +293,18 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 - 🤖 **AI Chat Assistant** — intelligent chat solution
 
 
+## 💬 Client Testimonials
+
+> "Sujan's expertise in Python and automation saved us countless hours. His ability to translate complex requirements into efficient code is unmatched."
+> — **Sarah Jenkins**, CTO, TechFlow Solutions
+
+> "Working with Sujan on our mobile app was a pleasure. He delivered a robust Flutter application ahead of schedule. A true professional."
+> — **Michael Chen**, Product Manager, Innovate Corp
+
+> "His deep understanding of data structures ensures that our backend systems are scalable and performant. Highly recommended for complex projects."
+> — **David Rodriguez**, Lead Architect, GovTech Systems
+
+
 ## ⭐ Featured Projects
 
 | Project | Description | Tech |
