@@ -103,6 +103,25 @@ I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I h
 
 ---
 
+## 🏆 Highlights
+
+- 💼 **6+ years** of hands-on experience across the IT sector
+- 🌐 Websites, 📱 mobile apps, and 🧾 business software delivered end to end
+- 🖥️ Server, networking, cloud, and complete office IT setup
+- 🤝 Direct communication, clear pricing, and long-term support
+
+## 🔄 How I Work
+
+| Step | What happens |
+|---|---|
+| 1️⃣ **Discuss** | We talk about your goal, budget, and timeline |
+| 2️⃣ **Plan** | I prepare the design and feature plan for your approval |
+| 3️⃣ **Build** | Development with regular progress updates |
+| 4️⃣ **Launch** | Testing, deployment, and go-live |
+| 5️⃣ **Support** | Maintenance, updates, and help whenever you need |
+
+---
+
 ## ⭐ Featured Projects
 
 | Project | Description | Tech |
@@ -132,6 +151,18 @@ I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I h
 <div align="center">
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+
+</div>
+
+---
+
+## 📬 Connect With Me
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-sujanpurkait%40yahoo.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujanpurkait@yahoo.com)
+[![GitHub](https://img.shields.io/badge/GitHub-SujanPurkait-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SujanPurkait)
+[![Location](https://img.shields.io/badge/Diamond%20Harbour-India-green?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/Diamond+Harbour)
 
 </div>
 
