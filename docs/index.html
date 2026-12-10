@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     
     <!-- Primary Meta Tags -->
     <title>Sujan Purkait | Senior Software Engineer & Cyber Security Expert</title>
@@ -17,14 +18,14 @@
     <meta property="og:url" content="https://sujanpurkait.dev/">
     <meta property="og:title" content="Sujan Purkait | Senior Software Engineer & Cyber Security Expert">
     <meta property="og:description" content="6+ years of experience in building secure, high-performance software, websites, and mobile applications.">
-    <meta property="og:image" content="https://sujanpurkait.github.io/SujanPurkait/profile.svg">
+    <meta property="og:image" content="https://sujanpurkait.github.io/SujanPurkait/images/og-cover.svg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://sujanpurkait.dev/">
     <meta property="twitter:title" content="Sujan Purkait | Software Engineer Portfolio">
     <meta property="twitter:description" content="Expertise in Python, Cyber Security, and AI. Over 6 years of delivering premium software solutions.">
-    <meta property="twitter:image" content="https://sujanpurkait.github.io/SujanPurkait/profile.svg">
+    <meta property="twitter:image" content="https://sujanpurkait.github.io/SujanPurkait/images/og-cover.svg">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -94,6 +95,21 @@
         transform: scale(1) rotate(0deg);
         opacity: 1;
       }
+
+      /* --- 3D & animation upgrade --- */
+      .tilt-card { transform-style: preserve-3d; will-change: transform; transition: transform .35s ease, box-shadow .35s ease, border-color .3s ease; }
+      .tilt-card:hover { box-shadow: 0 30px 60px -18px rgba(79,70,229,.45); }
+      .reveal { opacity: 0; transform: translateY(34px) rotateX(6deg); transition: opacity .8s ease, transform .8s cubic-bezier(.22,1,.36,1); }
+      .reveal.revealed { opacity: 1; transform: none; }
+      .animated-gradient { background-size: 220% 220%; animation: gradientShift 6s ease infinite; }
+      @keyframes gradientShift { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+      .orb { position: absolute; border-radius: 9999px; filter: blur(60px); pointer-events: none; z-index: 0; }
+      .orb-a { width: 340px; height: 340px; left: -80px; top: 12%; background: rgba(99,102,241,.35); animation: orbFloat 9s ease-in-out infinite; }
+      .orb-b { width: 280px; height: 280px; right: -60px; top: 38%; background: rgba(6,182,212,.30); animation: orbFloat 11s ease-in-out infinite reverse; }
+      @keyframes orbFloat { 0%,100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-36px) scale(1.12); } }
+      .float-chip { position: absolute; z-index: 5; align-items: center; padding: .55rem 1.1rem; border-radius: 9999px; font-weight: 700; font-size: .85rem; color: #e0e7ff; background: linear-gradient(135deg, rgba(79,70,229,.85), rgba(6,182,212,.75)); box-shadow: 0 18px 36px -12px rgba(79,70,229,.65); animation: chipFloat 5s ease-in-out infinite; }
+      @keyframes chipFloat { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-16px) rotate(2deg); } }
+      @media (prefers-reduced-motion: reduce) { .orb, .float-chip, .animated-gradient { animation: none; } .reveal { opacity: 1; transform: none; } }
     </style>
 
     <script type="importmap">
@@ -107,7 +123,7 @@
   }
 }
 </script>
-    <script type="module" crossorigin src="/SujanPurkait/assets/index-DOgu1z1Z.js"></script>
+    <script type="module" crossorigin src="/SujanPurkait/assets/index-CRKdhjLo.js"></script>
   </head>
   <body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-200 antialiased selection:bg-indigo-500 selection:text-white transition-colors duration-300">
     <div id="root"></div>
