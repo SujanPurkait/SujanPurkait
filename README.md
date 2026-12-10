@@ -151,6 +151,30 @@ I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I h
 ![Branding](https://img.shields.io/badge/Branding-C2185B?style=for-the-badge)
 ![Lead Generation](https://img.shields.io/badge/Lead_Generation-00838F?style=for-the-badge)
 
+### 🔐 **Cyber Security & Maintenance**
+
+![Cyber Security](https://img.shields.io/badge/Cyber_Security-263238?style=for-the-badge)
+![SSL](https://img.shields.io/badge/SSL_%26_HTTPS-2E7D32?style=for-the-badge)
+![Malware Removal](https://img.shields.io/badge/Malware_Removal-C62828?style=for-the-badge)
+![Backup & Recovery](https://img.shields.io/badge/Backup_%26_Recovery-1565C0?style=for-the-badge)
+![Website Maintenance](https://img.shields.io/badge/Website_Maintenance-6A1B9A?style=for-the-badge)
+
+### 🎬 **Video Editing & Content Creation**
+
+![Video Editing](https://img.shields.io/badge/Video_Editing-7B1FA2?style=for-the-badge)
+![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+![Thumbnail Design](https://img.shields.io/badge/Thumbnail_Design-F57C00?style=for-the-badge)
+![Reels & Shorts](https://img.shields.io/badge/Reels_%26_Shorts-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
+### 📊 **Data, Office & Business Tools**
+
+![MS Office](https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![CRM](https://img.shields.io/badge/CRM-00838F?style=for-the-badge)
+![ERP](https://img.shields.io/badge/ERP-4527A0?style=for-the-badge)
+![Data Entry & Reports](https://img.shields.io/badge/Data_%26_Reports-2E7D32?style=for-the-badge)
+
 </div>
 
 ## ⭐ Client Promise
