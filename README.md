@@ -14,7 +14,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=SujanPurkait&style=for-the-badge&color=blueviolet)
 
 📧 **sujanpurkait@yahoo.com**  
-🌐 **Portfolio:** [sujanpurkait.github.io/SujanPurkait](https://sujanpurkait.github.io/SujanPurkait/)
+🌐 **Portfolio:** [sujanpurkait.github.io](https://sujanpurkait.github.io/)
 
 </div>
 
