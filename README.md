@@ -175,6 +175,55 @@ I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I h
 ![ERP](https://img.shields.io/badge/ERP-4527A0?style=for-the-badge)
 ![Data Entry & Reports](https://img.shields.io/badge/Data_%26_Reports-2E7D32?style=for-the-badge)
 
+### 🧠 **Data Science, ML & Analytics**
+
+![Data Science](https://img.shields.io/badge/Data_Science-1565C0?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F57C00?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel Analytics](https://img.shields.io/badge/Excel_Analytics-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### 🎮 **Game, AR/VR & Emerging Tech**
+
+![Game Development](https://img.shields.io/badge/Game_Development-6A1B9A?style=for-the-badge)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![AR/VR](https://img.shields.io/badge/AR_%2F_VR-00838F?style=for-the-badge)
+![Blockchain](https://img.shields.io/badge/Blockchain-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-2E7D32?style=for-the-badge)
+![Chatbots](https://img.shields.io/badge/Chatbots-0088CC?style=for-the-badge)
+
+### 🧪 **Testing, QA & Project Management**
+
+![Software Testing](https://img.shields.io/badge/Software_Testing-C62828?style=for-the-badge)
+![Manual Testing](https://img.shields.io/badge/Manual_Testing-6D4C41?style=for-the-badge)
+![Bug Fixing](https://img.shields.io/badge/Bug_Fixing-D84315?style=for-the-badge)
+![Agile](https://img.shields.io/badge/Agile-1565C0?style=for-the-badge)
+![Project Management](https://img.shields.io/badge/Project_Management-4527A0?style=for-the-badge)
+![Documentation](https://img.shields.io/badge/Documentation-37474F?style=for-the-badge)
+
+### 🖥️ **System Administration & Hardware**
+
+![System Administration](https://img.shields.io/badge/System_Administration-263238?style=for-the-badge)
+![Computer Hardware](https://img.shields.io/badge/Computer_Hardware-4E342E?style=for-the-badge)
+![Printer & Peripherals](https://img.shields.io/badge/Printer_%26_Peripherals-546E7A?style=for-the-badge)
+![Biometric Systems](https://img.shields.io/badge/Biometric_Systems-00695C?style=for-the-badge)
+![POS Systems](https://img.shields.io/badge/POS_Systems-283593?style=for-the-badge)
+![CCTV & Security Systems](https://img.shields.io/badge/CCTV_%26_Security-37474F?style=for-the-badge)
+
+### 💼 **More Programming & Platforms**
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
 </div>
 
 ## ⭐ Client Promise
