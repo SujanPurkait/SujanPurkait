@@ -5,7 +5,7 @@
 I build complete digital solutions — **websites, mobile applications, and custom software** — from idea to launch. With **6+ years of experience in software development**, I help businesses go digital with fast, reliable, and user-friendly products.
 
 📍 Diamond Harbour, West Bengal, India
-🏢 Unique Bengal
+🏢 Sujan Purkait
 📧 sujanpurkait@yahoo.com
 
 ---
