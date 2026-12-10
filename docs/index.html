@@ -147,6 +147,11 @@
       .form-input:focus { border-color:#6366f1; box-shadow:0 0 0 3px rgba(99,102,241,.22); transform:translateY(-1px); }
       .form-error { margin-top:.4rem; font-size:.75rem; color:#ef4444; display:flex; align-items:center; gap:.25rem; }
       @media (prefers-reduced-motion: reduce) { .shape-3d,.chat-pulse,.loader-cube span,.slide-in{animation:none} }
+      .skill-badge { display:inline-flex; transform-style:preserve-3d; transition:transform .25s ease, filter .25s ease; }
+      .skill-badge img { height:28px; width:auto; border-radius:5px; box-shadow:0 8px 16px -8px rgba(15,23,42,.55); }
+      .skill-badge:hover { transform:perspective(500px) rotateX(10deg) rotateY(-10deg) translateY(-4px) scale(1.07); filter:brightness(1.08) drop-shadow(0 12px 14px rgba(79,70,229,.45)); }
+      .skill-badge-fallback { display:inline-flex; transition:transform .25s ease; }
+      .skill-badge-fallback:hover { transform:translateY(-3px) scale(1.05); }
     </style>
 
     <script type="importmap">
@@ -160,7 +165,7 @@
   }
 }
 </script>
-    <script type="module" crossorigin src="/SujanPurkait/assets/index-CkAiCxOl.js"></script>
+    <script type="module" crossorigin src="/SujanPurkait/assets/index-Bq3r4iMt.js"></script>
   </head>
   <body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-200 antialiased selection:bg-indigo-500 selection:text-white transition-colors duration-300">
     <div id="root"></div>
