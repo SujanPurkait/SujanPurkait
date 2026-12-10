@@ -3,7 +3,7 @@
 <img src="./assets/header-3d.svg" width="100%" alt="Sujan Purkait — 3D animated header" />
 
 <a href="https://github.com/SujanPurkait">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2C9CF4&center=true&vCenter=true&width=720&lines=I+build+websites+that+grow+businesses;Mobile+apps+with+clean%2C+modern+UI;Custom+software+%26+complete+IT+solutions;6%2B+years+of+software+development" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2C9CF4&center=true&vCenter=true&width=760&lines=I+build+websites+that+grow+businesses;Mobile+apps+with+clean%2C+modern+UI;Custom+software+%26+complete+IT+solutions;Networking%2C+servers%2C+cloud+%26+support;6%2B+years+of+software+development" alt="Typing animation" />
 </a>
 
 <br/>
@@ -21,46 +21,85 @@
 
 ## 👨‍💻 About Me
 
-I'm an **IT Engineer** with **6+ years of experience in software development**. I help businesses go digital with fast, reliable, and user-friendly products — handling everything end to end: planning, design, development, deployment, and support.
+I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I help businesses go digital with fast, reliable, and user-friendly products — handling everything end to end: planning, design, development, deployment, and support.
 
 - 🌐 Building modern, responsive **websites & web applications**
 - 📱 Developing **Android mobile applications** with clean UI
 - 🧾 Creating **custom software** — billing systems, management tools, automation
-- 🛠️ Providing complete **IT solutions** for small and growing businesses
+- 🖥️ Setting up **servers, networking, and office IT infrastructure**
+- ☁️ Deploying and maintaining projects on **cloud & hosting platforms**
+- 🛠️ Providing complete **IT support & solutions** for small and growing businesses
 - 🚀 Currently available for **new projects and collaborations**
 
 ---
 
-## 🚀 Services
+## 🚀 What I Do — Complete IT Services
 
-| Service | What you get |
+| Area | Services |
 |---|---|
-| 🌐 **Website Development** | Business websites, e-commerce, landing pages, web apps |
-| 📱 **Mobile App Development** | Android apps, modern UI, smooth performance |
-| 🧾 **Custom Software** | Billing, inventory, management & automation tools |
-| 🛠️ **IT Support & Solutions** | Setup, maintenance, and end-to-end digital services |
+| 🌐 **Website Development** | Business websites, e-commerce, landing pages, portfolios, web apps |
+| 📱 **Mobile App Development** | Android apps, modern UI, smooth performance, Play Store ready |
+| 🧾 **Custom Software** | Billing, inventory, pharmacy, school & business management software |
+| 🛒 **E-Commerce Solutions** | Online stores, payment gateway setup, order management |
+| 🖥️ **Server & Hosting** | VPS setup, domain & DNS, SSL, email setup, website migration |
+| 🌐 **Networking** | LAN/Wi-Fi setup, router configuration, office network support |
+| ☁️ **Cloud & Deployment** | Cloud hosting, backups, monitoring, performance tuning |
+| 🔐 **Security & Maintenance** | Updates, malware cleanup, data backup & recovery |
+| 🎨 **UI/UX & Graphics** | Clean interfaces, banners, logos, social media creatives |
+| 📈 **Digital Growth** | SEO basics, Google Business setup, analytics |
+| 🛠️ **IT Support** | Troubleshooting, system setup, end-to-end digital services |
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Tech Stack & Skills
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,androidstudio,git,github&perline=9" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,php,mysql,mongodb,firebase,androidstudio,kotlin,java,python,git,github,vscode,linux,windows,aws,gcp,docker,nginx,wordpress,figma,photoshop&perline=14" alt="Tech stack" />
 
-<br/><br/>
+</div>
 
+**💻 Frontend**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**⚙️ Backend & Databases**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+
+**📱 Mobile**
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+**☁️ Cloud, Servers & DevOps**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-</div>
+**🎨 Design & CMS**
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -80,13 +119,27 @@ I'm an **IT Engineer** with **6+ years of experience in software development**. 
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SujanPurkait&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/SujanPurkait/SujanPurkait/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+
+</div>
+
+---
+
+## 💡 Dev Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+
 </div>
 
 ---
 
 ## 🤝 Let's Work Together
 
-Have a project in mind — a **website**, a **mobile app**, or a **complete software solution**?
+Have a project in mind — a **website**, a **mobile app**, **custom software**, or a **complete IT solution** for your business?
 
 📩 Reach me at **sujanpurkait@yahoo.com** — let's build something great together.
 
