@@ -28,6 +28,7 @@ I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I h
 - 🧾 Creating **custom software** — billing systems, management tools, automation
 - 🖥️ Setting up **servers, networking, and office IT infrastructure**
 - ☁️ Deploying and maintaining projects on **cloud & hosting platforms**
+- 📣 Growing businesses with **digital marketing** — SEO, ads, social media, and content
 - 🛠️ Providing complete **IT support & solutions** for small and growing businesses
 - 🚀 Currently available for **new projects and collaborations**
 
@@ -46,7 +47,7 @@ I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I h
 | ☁️ **Cloud & Deployment** | Cloud hosting, backups, monitoring, performance tuning |
 | 🔐 **Security & Maintenance** | Updates, malware cleanup, data backup & recovery |
 | 🎨 **UI/UX & Graphics** | Clean interfaces, banners, logos, social media creatives |
-| 📈 **Digital Growth** | SEO basics, Google Business setup, analytics |
+| 📣 **Digital Marketing** | SEO, Google Ads, Meta (Facebook/Instagram) Ads, social media marketing, YouTube marketing, content & email marketing, Google Business Profile, analytics & growth strategy |
 | 🛠️ **IT Support** | Troubleshooting, system setup, end-to-end digital services |
 
 ---
@@ -134,6 +135,21 @@ I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I h
 ![Remote Support](https://img.shields.io/badge/Remote_Support-2E7D32?style=for-the-badge)
 ![Hardware](https://img.shields.io/badge/Hardware-6D4C41?style=for-the-badge)
 ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-D84315?style=for-the-badge)
+
+### 📣 **Digital Marketing**
+
+![SEO](https://img.shields.io/badge/SEO-2E7D32?style=for-the-badge&logo=google&logoColor=white)
+![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
+![Meta Ads](https://img.shields.io/badge/Meta_Ads-1877F2?style=for-the-badge&logo=meta&logoColor=white)
+![Social Media Marketing](https://img.shields.io/badge/Social_Media_Marketing-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
+![YouTube Marketing](https://img.shields.io/badge/YouTube_Marketing-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+![Content Marketing](https://img.shields.io/badge/Content_Marketing-6A1B9A?style=for-the-badge)
+![Email Marketing](https://img.shields.io/badge/Email_Marketing-F57C00?style=for-the-badge&logo=mailchimp&logoColor=white)
+![WhatsApp Marketing](https://img.shields.io/badge/WhatsApp_Marketing-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![Google Business Profile](https://img.shields.io/badge/Google_Business_Profile-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Branding](https://img.shields.io/badge/Branding-C2185B?style=for-the-badge)
+![Lead Generation](https://img.shields.io/badge/Lead_Generation-00838F?style=for-the-badge)
 
 </div>
 
