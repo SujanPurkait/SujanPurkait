@@ -56,9 +56,9 @@ I'm an **IT Engineer** with **6+ years of experience in software development**. 
 
 | Project | Description | Tech |
 |---|---|---|
-| [**Pharmacist Billing Website**](https://github.com/Uniquebengal/Pharmacist-billing-Website) | Trustmeds — pharmacy billing web application | TypeScript, React |
-| [**Tools**](https://github.com/Uniquebengal/Tools) | A collection of handy web tools | HTML, JavaScript |
-| [**myRDP**](https://github.com/Uniquebengal/myRDP) | Remote desktop utility project | Utility |
+| [**Pharmacist Billing Website**](https://github.com/SujanPurkait/Pharmacist-billing-Website) | Trustmeds — pharmacy billing web application | TypeScript, React |
+| [**Tools**](https://github.com/SujanPurkait/Tools) | A collection of handy web tools | HTML, JavaScript |
+| [**myRDP**](https://github.com/SujanPurkait/myRDP) | Remote desktop utility project | Utility |
 
 ---
 
