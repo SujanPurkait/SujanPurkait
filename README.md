@@ -156,6 +156,34 @@ I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I h
 
 ---
 
+## ❓ Frequently Asked Questions
+
+<details>
+<summary><b>What services do you offer?</b></summary>
+<br/>
+Websites, mobile apps, custom business software, e-commerce, server & hosting setup, networking, cloud deployment, security, design, and complete IT support — everything an IT business needs, end to end.
+</details>
+
+<details>
+<summary><b>How do we start a project?</b></summary>
+<br/>
+Just email me at <b>sujanpurkait@yahoo.com</b> with your idea. We will discuss the goal, budget, and timeline, then I will share a clear plan before starting.
+</details>
+
+<details>
+<summary><b>Do you provide support after launch?</b></summary>
+<br/>
+Yes — maintenance, updates, backups, and help whenever you need it. Long-term support is part of every project.
+</details>
+
+## 🗣️ Languages
+
+![Bengali](https://img.shields.io/badge/Bengali-Native-2e7d32?style=for-the-badge)
+![Hindi](https://img.shields.io/badge/Hindi-Fluent-ef6c00?style=for-the-badge)
+![English](https://img.shields.io/badge/English-Professional-1565c0?style=for-the-badge)
+
+---
+
 ## 📬 Connect With Me
 
 <div align="center">
