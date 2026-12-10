@@ -3,7 +3,7 @@
 <img src="./assets/header-3d.svg" width="100%" alt="Sujan Purkait — 3D animated header" />
 
 <a href="https://github.com/SujanPurkait">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2C9CF4&center=true&vCenter=true&width=760&lines=I+build+websites+that+grow+businesses;Mobile+apps+with+clean%2C+modern+UI;Custom+software+%26+complete+IT+solutions;Networking%2C+servers%2C+cloud+%26+support;6%2B+years+of+software+development" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2C9CF4&center=true&vCenter=true&width=760&lines=I+build+websites+that+grow+businesses;Mobile+apps+with+clean%2C+modern+UI;Custom+software+%26+complete+IT+solutions;Digital+marketing+that+grows+your+business;Networking%2C+servers%2C+cloud+%26+support;6%2B+years+of+IT+experience" alt="Typing animation" />
 </a>
 
 <br/>
