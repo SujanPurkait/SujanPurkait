@@ -21,7 +21,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an **IT Engineer** with **6+ years of experience** across the IT sector. I help businesses go digital with fast, reliable, and user-friendly products — handling everything end to end: planning, design, development, deployment, and support.
+I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across the complete IT sector — **websites, mobile applications, custom software, servers & networking, cloud, security, and digital marketing**. I help businesses go digital and grow online with fast, reliable, and user-friendly products, handling everything end to end: planning, design, development, deployment, marketing, and support.
 
 - 🌐 Building modern, responsive **websites & web applications**
 - 📱 Developing **Android mobile applications** with clean UI
