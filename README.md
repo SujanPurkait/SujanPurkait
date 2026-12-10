@@ -319,6 +319,20 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 
 <div align="center">
 
+
+<img src="https://github-readme-stats.vercel.app/api?username=SujanPurkait&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SujanPurkait&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SujanPurkait&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" width="100%" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=SujanPurkait&theme=tokyonight&no-frame=true&column=7" alt="GitHub trophies" />
+
+<br/><br/>
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SujanPurkait&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <br/><br/>
