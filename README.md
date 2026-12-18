@@ -1,3 +1,7 @@
+# Sujan Purkait — IT Engineer | Website & Mobile App Developer
+
+**Sujan Purkait** is a website developer and Android app developer from Diamond Harbour, West Bengal, India, building websites, mobile apps, custom software and digital marketing solutions for businesses in India and worldwide.
+
 <div align="center">
 
 <img src="./assets/header-3d.svg" width="100%" alt="Sujan Purkait — 3D animated header" />
@@ -13,7 +17,7 @@
 ![Available](https://img.shields.io/badge/Available%20for-Projects-orange?style=for-the-badge)
 ![Profile Views](https://komarev.com/ghpvc/?username=SujanPurkait&style=for-the-badge&color=blueviolet)
 
-📧 **sujanpurkait@yahoo.com**  
+📧 **sujanpurkait@yahoo.com** · 📞 **+91 7699180847**  
 🌐 **Portfolio:** [sujanpurkait.github.io](https://sujanpurkait.github.io/)
 
 </div>
@@ -379,6 +383,22 @@ Yes — maintenance, updates, backups, and help whenever you need it. Long-term 
 ![Bengali](https://img.shields.io/badge/Bengali-Native-2e7d32?style=for-the-badge)
 ![Hindi](https://img.shields.io/badge/Hindi-Fluent-ef6c00?style=for-the-badge)
 ![English](https://img.shields.io/badge/English-Professional-1565c0?style=for-the-badge)
+
+---
+
+## ⭐ Featured Open Source Projects
+
+Free, useful resources for developers — if any of these help you, a ⭐ star is appreciated!
+
+| Project | What it is |
+|---|---|
+| [Awesome AI Agents 2026](https://github.com/SujanPurkait/Awesome-AI-Agents-2026) | 78 curated AI agents and frameworks — coding agents, browser agents, multi-agent systems and more |
+| [Free Developer Tools 2026](https://github.com/SujanPurkait/Free-Developer-Tools-2026) | 83 free tools every developer needs — editors, APIs, databases, hosting, design and utilities |
+| [JavaScript Mini Projects 2026](https://github.com/SujanPurkait/JavaScript-Mini-Projects-2026) | 20 beginner-friendly JavaScript projects you can run in the browser, no build tools |
+| [Free AI Tools 2026](https://github.com/SujanPurkait/Free-AI-Tools-2026) | The best free AI tools for chat, coding, image, video and writing |
+| [1000 ChatGPT Prompts 2026](https://github.com/SujanPurkait/1000-ChatGPT-Prompts-2026) | 1,080 ready-to-use ChatGPT prompts for coding, marketing, business and more |
+| [Python Automation Scripts 2026](https://github.com/SujanPurkait/Python-Automation-Scripts-2026) | 27 useful Python automation scripts for files, PDFs, Excel, email and system tasks |
+| [Free Public APIs 2026](https://github.com/SujanPurkait/Free-Public-APIs-2026) | Curated free public APIs — weather, finance, news, maps, images and India open data |
 
 ---
 
