@@ -409,6 +409,74 @@ Free, useful resources for developers — if any of these help you, a ⭐ star i
 
 ---
 
+---
+
+## 🔥 Live GitHub Badges
+
+<div align="center">
+
+[![Followers](https://img.shields.io/github/followers/SujanPurkait?label=Followers&style=for-the-badge&color=blue)](https://github.com/SujanPurkait?tab=followers)
+[![Stars](https://img.shields.io/github/stars/SujanPurkait?label=Total%20Stars&style=for-the-badge&color=yellow)](https://github.com/SujanPurkait?tab=repositories)
+![Repos](https://img.shields.io/badge/Public%20Repos-30%2B-brightgreen?style=for-the-badge&logo=github)
+![Open Source](https://img.shields.io/badge/Open%20Source-Free%20Resources-purple?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+
+</div>
+
+## 📌 Pinned Project Cards
+
+<div align="center">
+
+<a href="https://github.com/SujanPurkait/AI-Tools-For-Everyone-2027"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=AI-Tools-For-Everyone-2027&theme=tokyonight&hide_border=true" alt="AI Tools for Everyone 2027" /></a>
+<a href="https://github.com/SujanPurkait/Free-HTML5-Games-Collection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=Free-HTML5-Games-Collection&theme=tokyonight&hide_border=true" alt="Free HTML5 Games Collection" /></a>
+
+<a href="https://github.com/SujanPurkait/UniqueBengal-Tools"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=UniqueBengal-Tools&theme=tokyonight&hide_border=true" alt="UniqueBengal Tools" /></a>
+<a href="https://github.com/SujanPurkait/Free-Telegram-Bot-Templates-2026"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=Free-Telegram-Bot-Templates-2026&theme=tokyonight&hide_border=true" alt="Free Telegram Bot Templates" /></a>
+
+</div>
+
+## 🛠️ Services — Hire Unique Bengal
+
+| Service | What you get |
+|---|---|
+| 🌐 Website Development | Business, portfolio and e-commerce websites with SEO |
+| 📱 Android App Development | Mobile apps and HTML5 brain/puzzle games |
+| 🤖 Telegram Bots | PDF, photo, sticker, resume, converter and quiz bots |
+| 🧰 Free Online Tools | 147 tools at [tools.uniquebengal.com](https://tools.uniquebengal.com/) |
+| 📣 Digital Marketing & SEO | Google visibility, content and social promotion |
+
+📩 Start a project: **sujanpurkait@yahoo.com** · 📞 **+91 7699180847** · 🌐 [uniquebengal.com](https://uniquebengal.com/)
+
+## 🤖 My Telegram Bots
+
+| Bot | Link |
+|---|---|
+| AI Photo Improver | [@aiphoto_improver_bot](https://t.me/aiphoto_improver_bot) |
+| PDF Tools Pro | [@easy_pdf_tools_bot](https://t.me/easy_pdf_tools_bot) |
+| Sticker Maker Pro | [@sticker_maker_pro_bot](https://t.me/sticker_maker_pro_bot) |
+| Resume Maker Pro | [@easy_resume_maker_bot](https://t.me/easy_resume_maker_bot) |
+| File Converter Pro | [@fileconverterpro2026_bot](https://t.me/fileconverterpro2026_bot) |
+| Quiz Game Master | [@quiz_game_master_bot](https://t.me/quiz_game_master_bot) |
+
+## 🎯 Current Focus
+
+- 🎮 HTML5 brain games for web and app stores
+- 🧰 Free online tools with daily SEO guides
+- 🤖 Telegram bots and AI automation for small businesses
+- 🌐 Client websites and Android apps under **Unique Bengal**
+
+## 💖 Support My Work
+
+<div align="center">
+
+[![Follow](https://img.shields.io/badge/Follow%20Me-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SujanPurkait)
+[![Star Repos](https://img.shields.io/badge/Star%20My%20Repos-%E2%AD%90-yellow?style=for-the-badge)](https://github.com/SujanPurkait?tab=repositories)
+[![Visit Unique Bengal](https://img.shields.io/badge/Visit-Unique%20Bengal-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://uniquebengal.com/)
+
+If a project helps you, a ⭐ star and a follow mean a lot — thank you!
+
+</div>
+
+
 ## 📬 Connect With Me
 
 <div align="center">
