@@ -1,6 +1,8 @@
-# Sujan Purkait — IT Engineer | Website & Mobile App Developer
+# Sujan Purkait — IT Engineer | Website, Android App & HTML5 Game Developer | Unique Bengal
 
-**Sujan Purkait** is a website developer and Android app developer from Diamond Harbour, West Bengal, India, building websites, mobile apps, custom software and digital marketing solutions for businesses in India and worldwide.
+**Sujan Purkait** is an IT Engineer and the founder of **[Unique Bengal](https://uniquebengal.com/)**, based in Diamond Harbour, West Bengal, India. He builds websites, Android mobile apps, HTML5 brain games, Telegram bots, custom software and digital marketing solutions for businesses in India and worldwide.
+
+🌐 **Company:** [uniquebengal.com](https://uniquebengal.com/) · 🧰 **Free Online Tools:** [tools.uniquebengal.com](https://tools.uniquebengal.com/) · 👤 **Profile:** [Sujan Purkait](https://uniquebengal.com/sujan-purkait.html)
 
 <div align="center">
 
@@ -18,7 +20,8 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=SujanPurkait&style=for-the-badge&color=blueviolet)
 
 📧 **sujanpurkait@yahoo.com** · 📞 **+91 7699180847**  
-🌐 **Portfolio:** [sujanpurkait.github.io](https://sujanpurkait.github.io/)
+🌐 **Unique Bengal:** [uniquebengal.com](https://uniquebengal.com/) · 🧰 **Tools:** [tools.uniquebengal.com](https://tools.uniquebengal.com/)  
+👤 **Portfolio:** [sujanpurkait.github.io](https://sujanpurkait.github.io/)
 
 </div>
 
@@ -41,7 +44,7 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 
 ## 📝 Bio
 
-**Sujan Purkait** is an IT Engineer from Diamond Harbour, India, with 6+ years of experience across the complete IT sector. He builds websites and web applications, develops Android mobile apps and custom business software, sets up servers, networking and cloud infrastructure, secures and maintains systems, and grows businesses through digital marketing — SEO, Google & Meta ads, social media, YouTube and content marketing. From the first idea to launch and long-term support, he handles every project end to end with clean design, honest pricing, on-time delivery and full support after launch.
+**Sujan Purkait** is an IT Engineer from Diamond Harbour, India, with 6+ years of experience across the complete IT sector. He builds websites and web applications, develops Android mobile apps and custom business software, sets up servers, networking and cloud infrastructure, secures and maintains systems, and grows businesses through digital marketing — SEO, Google & Meta ads, social media, YouTube and content marketing. From the first idea to launch and long-term support, he handles every project end to end with clean design, clear communication, on-time delivery and full support after launch.
 
 
 ## 🚀 What I Do — Complete IT Services
@@ -399,6 +402,10 @@ Free, useful resources for developers — if any of these help you, a ⭐ star i
 | [1000 ChatGPT Prompts 2026](https://github.com/SujanPurkait/1000-ChatGPT-Prompts-2026) | 1,080 ready-to-use ChatGPT prompts for coding, marketing, business and more |
 | [Python Automation Scripts 2026](https://github.com/SujanPurkait/Python-Automation-Scripts-2026) | 27 useful Python automation scripts for files, PDFs, Excel, email and system tasks |
 | [Free Public APIs 2026](https://github.com/SujanPurkait/Free-Public-APIs-2026) | Curated free public APIs — weather, finance, news, maps, images and India open data |
+| [AI Tools for Everyone 2027](https://github.com/SujanPurkait/AI-Tools-For-Everyone-2027) | Practical AI tools and workflows for students, creators, developers and small businesses |
+| [Free HTML5 Games Collection](https://github.com/SujanPurkait/Free-HTML5-Games-Collection) | 25 free single-file HTML5 brain and puzzle games by Unique Bengal — play in any browser |
+| [UniqueBengal Tools](https://github.com/SujanPurkait/UniqueBengal-Tools) | Free online tools by Unique Bengal — image, PDF, text, developer, calculator and SEO tools |
+| [Free Telegram Bot Templates 2026](https://github.com/SujanPurkait/Free-Telegram-Bot-Templates-2026) | 10 free runnable Python Telegram bot templates with admin panel and Telegram Stars shop |
 
 ---
 
@@ -408,6 +415,8 @@ Free, useful resources for developers — if any of these help you, a ⭐ star i
 
 [![Email](https://img.shields.io/badge/Email-sujanpurkait%40yahoo.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujanpurkait@yahoo.com)
 [![GitHub](https://img.shields.io/badge/GitHub-SujanPurkait-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SujanPurkait)
+[![Unique Bengal](https://img.shields.io/badge/Unique%20Bengal-uniquebengal.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://uniquebengal.com/)
+[![Free Tools](https://img.shields.io/badge/Free%20Tools-tools.uniquebengal.com-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tools.uniquebengal.com/)
 [![Location](https://img.shields.io/badge/Diamond%20Harbour-India-green?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/Diamond+Harbour)
 
 </div>
@@ -418,7 +427,9 @@ Free, useful resources for developers — if any of these help you, a ⭐ star i
 
 Have a project in mind — a **website**, a **mobile app**, **custom software**, or a **complete IT solution** for your business?
 
-📩 Reach me at **sujanpurkait@yahoo.com** — let's build something great together.
+📩 Reach me at **sujanpurkait@yahoo.com** or visit **[Unique Bengal](https://uniquebengal.com/)** — let's build something great together.
+
+**Keywords:** Sujan Purkait, Unique Bengal, IT Engineer India, website developer West Bengal, Android app developer, HTML5 game developer, Telegram bot developer, Python automation, JavaScript projects, free online tools, digital marketing, SEO.
 
 <div align="center">
 
