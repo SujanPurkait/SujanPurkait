@@ -328,22 +328,20 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 <div align="center">
 
 
-<img src="https://github-stats-extended.vercel.app/api?username=SujanPurkait&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SujanPurkait&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=SujanPurkait&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SujanPurkait&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SujanPurkait&theme=tokyonight" alt="Profile details" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SujanPurkait&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" width="100%" />
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SujanPurkait&theme=tokyonight" alt="GitHub stats summary" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SujanPurkait&theme=tokyonight" alt="Repos per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SujanPurkait&theme=tokyonight" alt="Most commit language" />
+<img src="https://github-profile-trophy.vercel.app/?username=SujanPurkait&theme=tokyonight&no-frame=true&column=7" alt="GitHub trophies" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=SujanPurkait&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SujanPurkait&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <br/><br/>
 
@@ -408,6 +406,8 @@ Free, useful resources for developers — if any of these help you, a ⭐ star i
 | [Free HTML5 Games Collection](https://github.com/SujanPurkait/Free-HTML5-Games-Collection) | 25 free single-file HTML5 brain and puzzle games by Unique Bengal — play in any browser |
 | [UniqueBengal Tools](https://github.com/SujanPurkait/UniqueBengal-Tools) | Free online tools by Unique Bengal — image, PDF, text, developer, calculator and SEO tools |
 | [Free Telegram Bot Templates 2026](https://github.com/SujanPurkait/Free-Telegram-Bot-Templates-2026) | 10 free runnable Python Telegram bot templates with admin panel and Telegram Stars shop |
+| [Free YouTube SEO Tools 2027](https://github.com/SujanPurkait/Free-YouTube-SEO-Tools-2027) | Free YouTube SEO templates: title formulas, description, hashtags, thumbnail and upload checklists |
+| [Awesome AI Prompts for Everyone](https://github.com/SujanPurkait/Awesome-AI-Prompts-For-Everyone) | Copy-paste AI prompts for students, creators, teachers, developers and small businesses |
 
 ---
 
@@ -428,11 +428,11 @@ Free, useful resources for developers — if any of these help you, a ⭐ star i
 
 <div align="center">
 
-<a href="https://github.com/SujanPurkait/AI-Tools-For-Everyone-2027"><img src="https://github-stats-extended.vercel.app/api/pin/?username=SujanPurkait&repo=AI-Tools-For-Everyone-2027&theme=tokyonight&hide_border=true" alt="AI Tools for Everyone 2027" /></a>
-<a href="https://github.com/SujanPurkait/Free-HTML5-Games-Collection"><img src="https://github-stats-extended.vercel.app/api/pin/?username=SujanPurkait&repo=Free-HTML5-Games-Collection&theme=tokyonight&hide_border=true" alt="Free HTML5 Games Collection" /></a>
+<a href="https://github.com/SujanPurkait/AI-Tools-For-Everyone-2027"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=AI-Tools-For-Everyone-2027&theme=tokyonight&hide_border=true" alt="AI Tools for Everyone 2027" /></a>
+<a href="https://github.com/SujanPurkait/Free-HTML5-Games-Collection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=Free-HTML5-Games-Collection&theme=tokyonight&hide_border=true" alt="Free HTML5 Games Collection" /></a>
 
-<a href="https://github.com/SujanPurkait/UniqueBengal-Tools"><img src="https://github-stats-extended.vercel.app/api/pin/?username=SujanPurkait&repo=UniqueBengal-Tools&theme=tokyonight&hide_border=true" alt="UniqueBengal Tools" /></a>
-<a href="https://github.com/SujanPurkait/Free-Telegram-Bot-Templates-2026"><img src="https://github-stats-extended.vercel.app/api/pin/?username=SujanPurkait&repo=Free-Telegram-Bot-Templates-2026&theme=tokyonight&hide_border=true" alt="Free Telegram Bot Templates" /></a>
+<a href="https://github.com/SujanPurkait/UniqueBengal-Tools"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=UniqueBengal-Tools&theme=tokyonight&hide_border=true" alt="UniqueBengal Tools" /></a>
+<a href="https://github.com/SujanPurkait/Free-Telegram-Bot-Templates-2026"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=Free-Telegram-Bot-Templates-2026&theme=tokyonight&hide_border=true" alt="Free Telegram Bot Templates" /></a>
 
 </div>
 
