@@ -328,8 +328,11 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 <div align="center">
 
 
-<img src="https://github-readme-stats.vercel.app/api?username=SujanPurkait&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SujanPurkait&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+[![Followers](https://img.shields.io/github/followers/SujanPurkait?label=Followers&style=for-the-badge&color=2C9CF4)](https://github.com/SujanPurkait?tab=followers)
+[![Total Stars](https://img.shields.io/github/stars/SujanPurkait?label=Total%20Stars&style=for-the-badge&color=yellow)](https://github.com/SujanPurkait?tab=repositories)
+![Repositories](https://img.shields.io/badge/Repositories-35-2C9CF4?style=for-the-badge&logo=github&logoColor=white)
+
+**Top languages:** JavaScript · TypeScript · Python · HTML · CSS
 
 <br/><br/>
 
@@ -337,11 +340,12 @@ I'm **Sujan Purkait**, an **IT Engineer** with **6+ years of experience** across
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=SujanPurkait&theme=tokyonight&no-frame=true&column=7" alt="GitHub trophies" />
+![Open Source](https://img.shields.io/badge/Open%20Source-Free%20Resources-purple?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+![Unique Bengal](https://img.shields.io/badge/Unique%20Bengal-Websites%20%7C%20Apps%20%7C%20Games-2C9CF4?style=for-the-badge)
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SujanPurkait&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=SujanPurkait&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <br/><br/>
 
@@ -424,17 +428,16 @@ Free, useful resources for developers — if any of these help you, a ⭐ star i
 
 </div>
 
-## 📌 Pinned Project Cards
+## 📌 Pinned Projects
 
-<div align="center">
-
-<a href="https://github.com/SujanPurkait/AI-Tools-For-Everyone-2027"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=AI-Tools-For-Everyone-2027&theme=tokyonight&hide_border=true" alt="AI Tools for Everyone 2027" /></a>
-<a href="https://github.com/SujanPurkait/Free-HTML5-Games-Collection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=Free-HTML5-Games-Collection&theme=tokyonight&hide_border=true" alt="Free HTML5 Games Collection" /></a>
-
-<a href="https://github.com/SujanPurkait/UniqueBengal-Tools"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=UniqueBengal-Tools&theme=tokyonight&hide_border=true" alt="UniqueBengal Tools" /></a>
-<a href="https://github.com/SujanPurkait/Free-Telegram-Bot-Templates-2026"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SujanPurkait&repo=Free-Telegram-Bot-Templates-2026&theme=tokyonight&hide_border=true" alt="Free Telegram Bot Templates" /></a>
-
-</div>
+| Project | What it is | Stars |
+|---|---|---|
+| [**AI Tools for Everyone 2027**](https://github.com/SujanPurkait/AI-Tools-For-Everyone-2027) | Curated free AI tools for everyone | ![Stars](https://img.shields.io/github/stars/SujanPurkait/AI-Tools-For-Everyone-2027?style=flat-square&color=yellow) |
+| [**Free HTML5 Games Collection**](https://github.com/SujanPurkait/Free-HTML5-Games-Collection) | Free browser brain & puzzle games | ![Stars](https://img.shields.io/github/stars/SujanPurkait/Free-HTML5-Games-Collection?style=flat-square&color=yellow) |
+| [**UniqueBengal Tools**](https://github.com/SujanPurkait/UniqueBengal-Tools) | 147 free online tools — [tools.uniquebengal.com](https://tools.uniquebengal.com/) | ![Stars](https://img.shields.io/github/stars/SujanPurkait/UniqueBengal-Tools?style=flat-square&color=yellow) |
+| [**Free Telegram Bot Templates**](https://github.com/SujanPurkait/Free-Telegram-Bot-Templates-2026) | Ready-to-use Telegram bot templates | ![Stars](https://img.shields.io/github/stars/SujanPurkait/Free-Telegram-Bot-Templates-2026?style=flat-square&color=yellow) |
+| [**Free Website Templates 2027**](https://github.com/SujanPurkait/Free-Website-Templates-2027) | Responsive HTML/CSS/JS templates for developers | ![Stars](https://img.shields.io/github/stars/SujanPurkait/Free-Website-Templates-2027?style=flat-square&color=yellow) |
+| [**Python Projects for Developers**](https://github.com/SujanPurkait/Python-Projects-For-Developers) | Stdlib-only Python CLI projects | ![Stars](https://img.shields.io/github/stars/SujanPurkait/Python-Projects-For-Developers?style=flat-square&color=yellow) |
 
 ## 🛠️ Services — Hire Unique Bengal
 
